@@ -1,0 +1,124 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+  font-family: 'Courier New', Courier, monospace sans-serif;
+  scroll-behavior: smooth;
+  scroll-padding-top: 10rem;
+}
+
+:root{
+    font-size: 62.5%;
+}
+body{
+    font-size: 1.6rem;
+}
+
+header{
+    background-color: oklch(67.3% 0.182 276.935);
+    color: white;
+    padding-block: 2rem;
+    position: fixed;
+    width: 100%;
+
+}
+
+.header{
+    max-width: 128rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    ul{
+        display: flex;
+        gap: 5rem;
+        list-style: none;
+    
+    }
+   }
+
+
+
+    a{
+        color: white;
+        text-decoration: none;
+    }
+
+    a:hover{
+        transform: scale(1.1);
+        font-weight: bold;
+        transition: ease-in-out .4s;
+    }
+
+    main{
+        background: oklch(55.6% 0 0);
+        min-height: calc(128svh - 11.8rem);
+        padding-block: 15.8rem 4rem;
+    }
+
+    .main-secao{
+    max-width: 120rem;
+    margin: 0 auto;
+    line-height: 2.3rem;
+
+
+    }
+
+    
+    section{
+        margin-bottom: 4rem;
+    }
+    
+    h2{
+        text-align: center;
+        margin-bottom: 2rem;
+        color: aliceblue;
+        padding-top: 1rem;
+    }
+    p{
+        color: white;
+        max-width: 70rem;
+        margin: 0 auto;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+   .bandeira-japao {
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    position: relative;
+   }
+    .circulo-vermelho {
+    width: 120px;
+    height: 120px;
+    background-color: #BC002D;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+     transform: translate(-50%, -50%);
+   }
+
+   div.bandeira {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    margin-right: 5rem;
+    justify-items: center;
+    padding-left: 5rem;
+    
+
+   }
+
+
+
+
+
+
+
+
+
+
+
+
